@@ -1,0 +1,8 @@
+{
+  "name": "aigameassistant-gi-vision",
+  "version": "0.1.0",
+  "description": "《原神》AI 助手画面识别资源",
+  "license": "GPL-3.0-only",
+  "main": "manifest.json",
+  "files": ["manifest.json", "models/*.json"]
+}
